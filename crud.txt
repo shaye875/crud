@@ -1,0 +1,15 @@
+1.1.insert INTO students(id,FullName,IdentityNumber,BirthDate) VALUES(4,'Jennifer Thomas',999411611,'2000-07-04');
+1.2.insert INTO students(id,FullName,IdentityNumber,BirthDate) VALUES(5,'Michael Clark',999494918,'1999-09-18');
+2.INSERT INTO lecturers(id,LecturerName,email) VALUES(7,'John Smith','jsmith@university.edu.il');
+2.1.insert into studi_hours(id,ClassId,MorningLecturerId,AfternoonLecturerId) VALUES(1,13,42,38);
+2.2.insert into studi_hours(id,ClassId,MorningLecturerId,AfternoonLecturerId) VALUES(2,38,17,25);
+4.SELECT * from classes;
+5.SELECT LecturerName FROM `lecturers` WHERE LecturerName LIKE 'M%';
+6.SELECT FullName FROM students ORDER BY id asc;
+SELECT FullName FROM students ORDER BY FullName asc;
+8.UPDATE students set FullName = 'Smith Jame' WHERE id = 999411611;
+9.UPDATE lecturers set email = 'noemail@school' WHERE email is NULL;
+10.UPDATE students set age = 26;
+11.DELETE from studi_hours
+WHERE ClassId > 30;
+
